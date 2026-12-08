@@ -1,6 +1,6 @@
 # pstcoop: co-op multiplayer for Planescape: Torment EE
 
-Two players, each with their own Nameless One, in the same game of
+multiple players, each with their own Nameless One, in the same game of
 Planescape: Torment: Enhanced Edition (v3.1.4, Windows).
 
 PST:EE runs on the Infinity Engine EE, which still contains the multiplayer code

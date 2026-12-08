@@ -13,11 +13,8 @@ turns it back on:
 - **Engine fixes**: `TormentCoop.exe`, a patched copy of `Torment.exe`, fixes the
   crashes and the PST-only engine code that assumed one Nameless One.
   `Torment.exe` itself is never changed.
-- **Game data**: dialogues, area scripts and cutscenes are adjusted so a second
+- **Game data**: dialogues, area scripts and cutscenes are adjusted so another
   Nameless One can talk, level, die and come back, and move through the story.
-
-Status: **0.37**. It has been tested with two copies on
-one PC; over the internet and in combat it is barely tested.
 
 Players: see [`package/README.txt`](package/README.txt), the file that ships in
 the zip. It covers installing, connecting, hosting, saving and known issues.
@@ -28,10 +25,10 @@ This file is for building and working on the mod.
 - PST:EE **v3.1.4** (GOG and Steam builds are identical). Every exe patch checks
   the original bytes first, so another version gets the menus and data changes
   but no engine fixes.
-- **BG2:EE**, installed, at build time only. The multiplayer menus and their UI
+- **(If working on the mod) BG2:EE**, installed, at build time only. The multiplayer menus and their UI
   strings are read from it while building. Nothing from BG2:EE is stored in this
   repo.
-- Python 3 (standard library only for building; some research tools need extra
+- **(If working on the mod)** Python 3 (standard library; some research tools need extra
   packages, listed with each tool below).
 
 The repo is meant to sit inside the PST:EE game folder (`<game>/pstcoop`); the
@@ -172,14 +169,6 @@ Notes:
   window, not only the host's.
 - Multiplayer saves are in `Documents\Planescape Torment - Enhanced Edition\mpsave`;
   crash dumps in `Documents\Infinity Engine - Enhanced Edition\crash`.
-
-## Releasing
-
-1. Bump `coopVersion` in `lua/M_COOP.lua`.
-2. Add a "NEW IN" section and update "KNOWN ISSUES" in `package/README.txt`.
-3. Build with no `COOP_*` variables set: `python -I tools/package.py`.
-4. Test the zip on a clean copy: unzip it into the game folder, run
-   `install.bat`, and check that it reports the exe patch as applied.
 
 ## Uninstall (development copy)
 
